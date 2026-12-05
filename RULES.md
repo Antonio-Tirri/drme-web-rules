@@ -61,11 +61,11 @@ Descrizione PR (modello):
 
 - Colori brand:
   - Blu: `#1877F2`
-  - Testo scuro / "dr", "e" su sfondo chiaro: `#11141A`
+  - Testo scuro (anche lettere bianche del logo su sfondo chiaro): `#11141A`
   - Fondo scuro: `#0A0E18`
   - Bianco: `#FFFFFF`
-- Logo: "dr" ed "e" nel colore del testo (nero su chiaro, bianco su scuro); "m" e ".tech" sempre blu. Icona: "d" pixel bianca a tratto singolo su quadrato blu arrotondato. Mai ricolorare, deformare o ricomporre il logo.
-- Sottotitolo del logo: `drommer electronics`, minuscolo, Poppins Bold, larghezza pari a "drme.tech".
+- Logo: "drme tech" a celle (pixel). Riga 1 "drme": "d" grande sempre blu, a righe; "rme" nel colore del testo (nero su chiaro, bianco su scuro). Icona: "d" pixel bianca a tratto singolo su quadrato blu arrotondato. Mai ricolorare, deformare o ricomporre il logo; i file vengono dalla geometria condivisa del sito (`public/assets/logo-cells.js`).
+- Riga 2 del logo: `tech`, minuscolo, celle al 77% di quelle di "drme", lettere spaziate fino alla stessa larghezza di "drme", nel colore del testo.
 - Carattere: Poppins (Google Fonts) con fallback `system-ui, sans-serif`.
 - Colori definiti solo come variabili CSS in `:root`; nessun colore letterale nei componenti.
 - Tono dei testi: tecnico, diretto, frasi brevi, voce attiva. Niente superlativi vuoti.
